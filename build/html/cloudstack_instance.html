@@ -48,7 +48,11 @@
 <li class="toctree-l1"><a class="reference internal" href="vpn.html">连接VPN</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="cloudstack.html">私有云管理界面（Cloudstack）使用教程</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="cloudstack_login.html">登陆用户界面</a></li>
-<li class="toctree-l2 current"><a class="current reference internal" href="#">管理实例</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">管理实例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ssh">上传/创建SSH密钥对</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">创建实例</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -81,6 +85,58 @@
   <section id="id1">
 <h1>管理实例<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
 <p>有关实例的定义详见：<a class="reference internal" href="introduction.html#id2"><span class="std std-ref">术语解释</span></a></p>
+<section id="ssh">
+<h2>上传/创建SSH密钥对<a class="headerlink" href="#ssh" title="Link to this heading"></a></h2>
+<p>对于Linux系统，SSH密钥访问是更推荐的访问方式（相比密码）。</p>
+<ol class="arabic">
+<li><p>点击左侧导航栏“计算 -&gt; SSH密钥对”。此界面可查看已有SSH密钥对。</p></li>
+<li><p>点击上方蓝色“生成SSH密钥对”</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/ssh_key.png"><img alt="add ssh key" src="_images/ssh_key.png" style="width: 600px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>在弹出的窗口中填写名称，并粘贴已有的SSH公钥。如果不填写公钥，系统将自动生成密钥对，并提供私钥的下载地址。</p>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>在SSH密钥对中，存在私钥和公钥两个文件。私钥是敏感的，不应当上传到任何服务器，也不应发送给其他人。公钥是可以公开的，可以上传到服务器以供认证，也可以发送给其他人。</p>
+</div>
+</div></blockquote>
+</li>
+<li><p>单击确定以保存SSH密钥对。请妥善保管私钥文件。</p></li>
+</ol>
+</section>
+<section id="id2">
+<h2>创建实例<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<p>实例通常通过模板创建，也可以创建不带操作系统模板的空白实例，然后挂载ISO文件自行安装操作系统。</p>
+<ol class="arabic">
+<li><p>在左侧导航栏进入计算（Compute） -&gt; 实例（Instances）。</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/create_instance.png"><img alt="create config" src="_images/create_instance.png" style="width: 600px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>选择私有云对应的资源域。</p></li>
+<li><p>选择合适的操作系统模板。</p>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>也可采用ISO镜像启动。启动后打开控制台自行安装操作系统。控制台使用方法详见：<a class="reference internal" href="introduction.html#id2"><span class="std std-ref">术语解释</span></a></p>
+</div>
+</div></blockquote>
+</li>
+<li><dl class="simple">
+<dt>选择合适的计算方案，在右下角会显示具体配置和价格信息。</dt><dd><p>根磁盘是操作系统所在盘，默认100GB。重载根磁盘选项可以重新选择合适的磁盘大小。</p>
+</dd>
+</dl>
+</li>
+<li><p>数据盘作为第二硬盘附加在操作系统内。默认没有挂载，需要进入系统后手动分区、格式化和挂载。</p></li>
+<li><p>网络如无特殊需求选择默认网络。IP地址和MAC地址建议留空，系统会自行分配。</p></li>
+<li><p>选择合适的SSH密钥对。添加SSH密钥对方法详见：<a class="reference internal" href="#ssh"><span class="std std-ref">上传/创建SSH密钥对</span></a></p></li>
+<li><p>填写实例名称，该名称必须在该网络域内唯一。如果系统弹出错误，请更换名称重试。如不填写，系统将自行生成。</p></li>
+</ol>
+</section>
 </section>
 
 
