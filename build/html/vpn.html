@@ -1,0 +1,190 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>连接VPN &mdash; 基础设施即服务——私有云文档 0.1 文档</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=7c91f8fd"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/translations.js?v=beaddf03"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="私有云管理界面（Cloudstack）使用教程" href="cloudstack.html" />
+    <link rel="prev" title="私有云架构简介" href="introduction.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            基础设施即服务——私有云文档
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">目录:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">私有云架构简介</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">连接VPN</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">获得VPN配置文件、用户名及密码</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#windows">Windows客户端</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#mac">Mac客户端</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cloudstack.html">私有云管理界面（Cloudstack）使用教程</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">基础设施即服务——私有云文档</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">连接VPN</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/vpn.rst.txt" rel="nofollow"> 查看页面源码</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="vpn">
+<h1>连接VPN<a class="headerlink" href="#vpn" title="Link to this heading"></a></h1>
+<p>对于私有云，需要连接VPN才能访问私有云服务器。本系统采用OpenVPN技术，同时支持Windows和Mac客户端</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>连接VPN前请确保所使用电脑中没有病毒。如果电脑有异常情况，请不要连接至私有云服务器内网。</p>
+</div>
+<section id="id1">
+<h2>获得VPN配置文件、用户名及密码<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
+<p>向管理员索要VPN配置文件，同时后台创建用户名及密码。用户名要求字母开头，密码至少12位，且包含大小写字母以及数字</p>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>VPN配置文件中包含敏感认证密钥，请妥善保管，不要发送给他人。</p>
+</div>
+</section>
+<section id="windows">
+<h2>Windows客户端<a class="headerlink" href="#windows" title="Link to this heading"></a></h2>
+<ol class="arabic">
+<li><p>点击下载Windows客户端：</p>
+<blockquote>
+<div><p><a class="reference external" href="https://baidu.com">OpenVPN安装包.msi</a></p>
+</div></blockquote>
+</li>
+<li><p>按照指引完成后，双击如下桌面图标</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/OpenVPN_logo.png"><img alt="OpenVPN logo" src="_images/OpenVPN_logo.png" style="width: 150px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>右击底部菜单栏中OpenVPN GUI图标，Import -&gt; Import file</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/import_vpn_config.png"><img alt="import config" src="_images/import_vpn_config.png" style="width: 600px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>选择相应的配置文件.ovpn文件</p></li>
+<li><p>连接导入的VPN，在弹出的验证界面输入用户名和密码</p></li>
+<li><p>如需断开连接，右击底部菜单栏图标 -&gt; 对应的连接 -&gt; Disconnect</p></li>
+</ol>
+</section>
+<section id="mac">
+<h2>Mac客户端<a class="headerlink" href="#mac" title="Link to this heading"></a></h2>
+<ol class="arabic">
+<li><p>点击下载Mac客户端：</p>
+<blockquote>
+<div><p><a class="reference external" href="https://baidu.com">Tunnelblick.DMG</a></p>
+</div></blockquote>
+</li>
+<li><p>将Tunnelblick程序复制到桌面，并双击打开</p>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>如有弹出需要输入密码提示框请输入电脑开机密码并确定</p>
+</div>
+<a class="reference internal image-reference" href="_images/Tunnelblick.png"><img alt="tunnelblock" src="_images/Tunnelblick.png" style="width: 600px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>将合适的配置文件（.ovpn文件）拖入Tunnelblick的配置区</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/drag_config.png"><img alt="drag config" src="_images/drag_config.png" style="width: 400px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>选择“只是我”并输入开机密码</p></li>
+<li><p>单机“选项”标签卡，将“在故意断开连接时”和“在意外断开连接时”改为“重置主要接口”。同时勾选“通过VPN路由所有IPv4流量”。</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/openvpn_additional_config.png"><img alt="additional config" src="_images/openvpn_additional_config.png" style="width: 600px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>单击程序右下角连接，并输入用户名和密码以连接VPN</p></li>
+<li><p>如需断开连接只需单击右下角断开连接</p></li>
+</ol>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="introduction.html" class="btn btn-neutral float-left" title="私有云架构简介" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="cloudstack.html" class="btn btn-neutral float-right" title="私有云管理界面（Cloudstack）使用教程" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2025, 上海三鸣云信息有限公司。</p>
+  </div>
+
+  利用 <a href="https://www.sphinx-doc.org/">Sphinx</a> 构建，使用的 
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">主题</a>
+    由 <a href="https://readthedocs.org">Read the Docs</a> 开发.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
