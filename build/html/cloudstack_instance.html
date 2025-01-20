@@ -20,6 +20,7 @@
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="索引" href="genindex.html" />
     <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="访问实例" href="access_server.html" />
     <link rel="prev" title="登陆用户界面" href="cloudstack_login.html" /> 
 </head>
 
@@ -55,6 +56,7 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="access_server.html">访问实例</a></li>
 </ul>
 
         </div>
@@ -92,7 +94,7 @@
 <li><p>点击左侧导航栏“计算 -&gt; SSH密钥对”。此界面可查看已有SSH密钥对。</p></li>
 <li><p>点击上方蓝色“生成SSH密钥对”</p>
 <blockquote>
-<div><a class="reference internal image-reference" href="_images/ssh_key.png"><img alt="add ssh key" src="_images/ssh_key.png" style="width: 600px;" />
+<div><a class="reference internal image-reference" href="_images/ssh_key.png"><img alt="add ssh key" src="_images/ssh_key.png" style="width: 800px;" />
 </a>
 </div></blockquote>
 </li>
@@ -113,7 +115,7 @@
 <ol class="arabic">
 <li><p>在左侧导航栏进入计算（Compute） -&gt; 实例（Instances）。</p>
 <blockquote>
-<div><a class="reference internal image-reference" href="_images/create_instance.png"><img alt="create config" src="_images/create_instance.png" style="width: 600px;" />
+<div><a class="reference internal image-reference" href="_images/create_instance.png"><img alt="create config" src="_images/create_instance.png" style="width: 800px;" />
 </a>
 </div></blockquote>
 </li>
@@ -135,7 +137,20 @@
 <li><p>网络如无特殊需求选择默认网络。IP地址和MAC地址建议留空，系统会自行分配。</p></li>
 <li><p>选择合适的SSH密钥对。添加SSH密钥对方法详见：<a class="reference internal" href="#ssh"><span class="std std-ref">上传/创建SSH密钥对</span></a></p></li>
 <li><p>填写实例名称，该名称必须在该网络域内唯一。如果系统弹出错误，请更换名称重试。如不填写，系统将自行生成。</p></li>
+<li><p>等待3-5分钟，如果服务器资源足够，实例将成功启动。如果启动失败，请删除实例，更换请求资源后重试。</p>
+<blockquote>
+<div><div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>实例删除后其附带的硬盘也将删除。删除前请仔细确认。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>GPU实例在GPU资源不足，CPU、内存资源足够时会成功启动，但实例中没有GPU存在，请及时进系统确认。</p>
+</div>
+</div></blockquote>
+</li>
 </ol>
+<p>访问实例</p>
 </section>
 </section>
 
@@ -144,6 +159,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
         <a href="cloudstack_login.html" class="btn btn-neutral float-left" title="登陆用户界面" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="access_server.html" class="btn btn-neutral float-right" title="访问实例" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
