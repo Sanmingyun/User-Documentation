@@ -1,1 +1,1 @@
-rsync -a --info=progress2 build/html sanmingyun@192.168.15.22:/var/www/
+rsync -a --info=progress2 build/html sanmingyun@192.168.15.22:/var/www/ --delete

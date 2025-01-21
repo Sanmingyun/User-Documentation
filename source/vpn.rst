@@ -36,7 +36,7 @@ Mac客户端
 ---------------------------------
 #. 点击下载Mac客户端：
 
-    `Tunnelblick.DMG <https://downloads.sanming.cloud:18443/assets/Tunnelblick.msi>`_
+    `Tunnelblick.DMG <https://downloads.sanming.cloud:18443/assets/Tunnelblick.dmg>`_
 
 #. 将Tunnelblick程序复制到桌面，并双击打开
 
