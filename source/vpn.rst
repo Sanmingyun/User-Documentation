@@ -16,7 +16,7 @@ Windows客户端
 ---------------------------------
 #. 点击下载Windows客户端：
 
-    `OpenVPN安装包.msi <https://baidu.com>`_
+    `OpenVPN安装包.msi <https://downloads.sanming.cloud:18443/assets/openvpn_installer.msi>`_
 #. 按照指引完成后，双击如下桌面图标
 
     .. image:: images/OpenVPN_logo.png
@@ -36,7 +36,7 @@ Mac客户端
 ---------------------------------
 #. 点击下载Mac客户端：
 
-    `Tunnelblick.DMG <https://baidu.com>`_
+    `Tunnelblick.DMG <https://downloads.sanming.cloud:18443/assets/Tunnelblick.msi>`_
 
 #. 将Tunnelblick程序复制到桌面，并双击打开
 
