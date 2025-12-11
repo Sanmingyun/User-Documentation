@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>连接VPN-Windows客户端 &mdash; 基础设施即服务——CloudStack使用教程 0.1 文档</title>
+  <title>上传/创建SSH密钥对 &mdash; 基础设施即服务——私有云文档 0.1 文档</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
 
@@ -19,7 +19,9 @@
       <script src="_static/translations.js?v=beaddf03"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="索引" href="genindex.html" />
-    <link rel="search" title="搜索" href="search.html" /> 
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="创建实例" href="create_instance.html" />
+    <link rel="prev" title="登陆用户界面" href="cloudstack_login.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -31,7 +33,7 @@
           
           
           <a href="index.html" class="icon icon-home">
-            基础设施即服务——CloudStack使用教程
+            基础设施即服务——私有云文档
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
@@ -41,18 +43,22 @@
   </form>
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
-              <!-- Local TOC -->
-              <div class="local-toc"><ul>
-<li><a class="reference internal" href="#">连接VPN-Windows客户端</a></li>
+              <p class="caption" role="heading"><span class="caption-text">目录:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">私有云架构简介</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vpn.html">连接VPN</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cloudstack_login.html">登陆用户界面</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">上传/创建SSH密钥对</a></li>
+<li class="toctree-l1"><a class="reference internal" href="create_instance.html">创建实例</a></li>
 </ul>
-</div>
+
         </div>
       </div>
     </nav>
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="index.html">基础设施即服务——CloudStack使用教程</a>
+          <a href="index.html">基础设施即服务——私有云文档</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -60,9 +66,9 @@
           <div role="navigation" aria-label="页面导航">
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">连接VPN-Windows客户端</li>
+      <li class="breadcrumb-item active">上传/创建SSH密钥对</li>
       <li class="wy-breadcrumbs-aside">
-            <a href="_sources/vpn-windows.rst.txt" rel="nofollow"> 查看页面源码</a>
+            <a href="_sources/upload_sshkey.rst.txt" rel="nofollow"> 查看页面源码</a>
       </li>
   </ul>
   <hr/>
@@ -70,14 +76,36 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  <section id="vpn-windows">
-<h1>连接VPN-Windows客户端<a class="headerlink" href="#vpn-windows" title="Link to this heading"></a></h1>
+  <section id="ssh">
+<h1>上传/创建SSH密钥对<a class="headerlink" href="#ssh" title="Link to this heading"></a></h1>
+<p>对于Linux系统，SSH密钥访问是更推荐的访问方式（相比密码）。</p>
+<ol class="arabic">
+<li><p>点击左侧导航栏“计算 -&gt; SSH密钥对”。此界面可查看已有SSH密钥对。</p></li>
+<li><p>点击上方蓝色“生成SSH密钥对”</p>
+<blockquote>
+<div><a class="reference internal image-reference" href="_images/ssh_key.png"><img alt="add ssh key" src="_images/ssh_key.png" style="width: 800px;" />
+</a>
+</div></blockquote>
+</li>
+<li><p>在弹出的窗口中填写名称，并粘贴已有的SSH公钥。如果不填写公钥，系统将自动生成密钥对，并提供私钥的下载地址。</p>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>在SSH密钥对中，存在私钥和公钥两个文件。私钥是敏感的，不应当上传到任何服务器，也不应发送给其他人。公钥是可以公开的，可以上传到服务器以供认证，也可以发送给其他人。</p>
+</div>
+</div></blockquote>
+</li>
+<li><p>单击确定以保存SSH密钥对。请妥善保管私钥文件。</p></li>
+</ol>
 </section>
 
 
            </div>
           </div>
-          <footer>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="cloudstack_login.html" class="btn btn-neutral float-left" title="登陆用户界面" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="create_instance.html" class="btn btn-neutral float-right" title="创建实例" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
 
   <hr/>
 

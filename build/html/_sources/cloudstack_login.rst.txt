@@ -6,6 +6,7 @@
     .. image:: images/cloudstack_login.png
         :width: 500
         :alt: cloudstack login
+
 #. 在登录界面输入用户名、密码以及域
 
 
@@ -57,6 +58,7 @@
 #. 如需更改密码，在账户配置界面单击右上角更改密码按钮，并输入当前密码和新密码
 
     .. note::
+        
         该密码是云管理界面登录密码，和VPN密码、实例密码无关
 
     .. image:: images/change_password.png

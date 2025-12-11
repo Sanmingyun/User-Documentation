@@ -17,11 +17,13 @@ Windows客户端
 #. 点击下载Windows客户端：
 
     `OpenVPN安装包.msi <https://downloads.sanming.cloud:18443/assets/openvpn_installer.msi>`_
+
 #. 按照指引完成后，双击如下桌面图标
 
     .. image:: images/OpenVPN_logo.png
         :width: 150
         :alt: OpenVPN logo
+
 #. 右击底部菜单栏中OpenVPN GUI图标，Import -> Import file
 
     .. image:: images/import_vpn_config.png

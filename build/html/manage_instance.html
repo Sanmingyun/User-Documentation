@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>私有云管理界面（Cloudstack）使用教程 &mdash; 基础设施即服务——私有云文档 0.1 文档</title>
+  <title>管理实例 &mdash; 基础设施即服务——私有云文档 0.1 文档</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
 
@@ -19,9 +19,7 @@
       <script src="_static/translations.js?v=beaddf03"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="索引" href="genindex.html" />
-    <link rel="search" title="搜索" href="search.html" />
-    <link rel="next" title="登陆用户界面" href="cloudstack_login.html" />
-    <link rel="prev" title="连接VPN" href="vpn.html" /> 
+    <link rel="search" title="搜索" href="search.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -44,15 +42,12 @@
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
               <p class="caption" role="heading"><span class="caption-text">目录:</span></p>
-<ul class="current">
+<ul>
 <li class="toctree-l1"><a class="reference internal" href="introduction.html">私有云架构简介</a></li>
 <li class="toctree-l1"><a class="reference internal" href="vpn.html">连接VPN</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">私有云管理界面（Cloudstack）使用教程</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_login.html">登陆用户界面</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_instance.html">管理实例</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="access_server.html">访问实例</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cloudstack_login.html">登陆用户界面</a></li>
+<li class="toctree-l1"><a class="reference internal" href="upload_sshkey.html">上传/创建SSH密钥对</a></li>
+<li class="toctree-l1"><a class="reference internal" href="create_instance.html">创建实例</a></li>
 </ul>
 
         </div>
@@ -69,9 +64,9 @@
           <div role="navigation" aria-label="页面导航">
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">私有云管理界面（Cloudstack）使用教程</li>
+      <li class="breadcrumb-item active">管理实例</li>
       <li class="wy-breadcrumbs-aside">
-            <a href="_sources/cloudstack.rst.txt" rel="nofollow"> 查看页面源码</a>
+            <a href="_sources/manage_instance.rst.txt" rel="nofollow"> 查看页面源码</a>
       </li>
   </ul>
   <hr/>
@@ -79,37 +74,23 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  <section id="cloudstack">
-<h1>私有云管理界面（Cloudstack）使用教程<a class="headerlink" href="#cloudstack" title="Link to this heading"></a></h1>
-<p>私有云管理界面为使用者提供一个管理云实例的平台。每个用户账号属于一个域，由域管理员统一管控。
-用户可以自行开启、关闭实例，或更改配置。每个用户有初始限额，如需使用超过限额的资源，请联系域管理员。
-在云管理平台中开启合适的实例后，用户可以通过ssh（Linux系统）或Remote Desktop（Windows系统）连接实例。
-云管理平台也提供控制台用于访问实例。</p>
-<div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">目录:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="cloudstack_login.html">登陆用户界面</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_login.html#id2">用户界面概览</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_login.html#id3">更改语言</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_login.html#id4">更改账户信息和密码</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="cloudstack_instance.html">管理实例</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_instance.html#ssh">上传/创建SSH密钥对</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cloudstack_instance.html#id2">创建实例</a></li>
-</ul>
-</li>
-</ul>
-</div>
+  <section id="id1">
+<h1>管理实例<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
+<section id="id2">
+<h2>更改实例密码<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+</section>
+<section id="ssh">
+<h2>更改/添加实例SSH密钥对<a class="headerlink" href="#ssh" title="Link to this heading"></a></h2>
+</section>
+<section id="id3">
+<h2>缩放实例<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+</section>
 </section>
 
 
            </div>
           </div>
-          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
-        <a href="vpn.html" class="btn btn-neutral float-left" title="连接VPN" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
-        <a href="cloudstack_login.html" class="btn btn-neutral float-right" title="登陆用户界面" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
-    </div>
+          <footer>
 
   <hr/>
 
